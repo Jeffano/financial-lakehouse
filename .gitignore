@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+terraform/terraform.tfvars
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+.great_expectations/uncommitted/
+*.json.tmp
